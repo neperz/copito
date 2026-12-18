@@ -9,24 +9,27 @@
 O **COPITO** nasceu para facilitar ouvir todo o catálogo do **Gunzito** em qualquer lugar — no navegador, no **iPhone** ou no **Android** — com visual moderno neo-pop, **reprodução contínua com a tela bloqueada**, **modo offline real**, **letra sincronizada com auto-scroll + Karaokê**, **saída para Alexa/Bluetooth** e **compartilhamento no WhatsApp e Instagram Stories**.
 
 [![Acessar Web Player](https://img.shields.io/badge/Web%20Player-Abrir%20Agora-FF008C?style=for-the-badge&logo=googlechrome&logoColor=white)](https://neperz.github.io/gunzito-player/)
-[![Baixar APK Android](https://img.shields.io/badge/Android-Baixar%20APK-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/neperz/copito-android/releases/latest)
-[![App iOS](https://img.shields.io/badge/iPhone%20%2F%20iOS-C%C3%B3digo%20%2F%20IPA-000000?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/neperz/copito-ios)
+[![Baixar APK Android](https://img.shields.io/badge/Android-Baixar%20APK%20(v1.0.0)-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/neperz/copito/releases/latest/download/copito-v1.0.0.apk)
+[![Releases & Downloads](https://img.shields.io/badge/Releases-APK%20%2F%20IPA-00F0FF?style=for-the-badge&logo=github&logoColor=161124)](https://github.com/neperz/copito/releases/latest)
 
 <p align="center"><img src="./assets/copito-divider.svg" width="100%" /></p>
 
-## 📦 Repositórios e Downloads
+## 📦 Downloads e Acesso Oficial
 
-| Plataforma | Descrição | Download / Acesso Direto | Repositório |
-| :--- | :--- | :--- | :--- |
-| **🌐 Web Player (PWA)** | Roda direto no navegador (PC/Mac/Mobile), sem instalar nada | [**Abrir COPITO Web**](https://neperz.github.io/gunzito-player/) | [neperz/gunzito-player](https://github.com/neperz/gunzito-player) |
-| **🤖 Android (Nativo)** | App Flutter/Android com Foreground Service, tela bloqueada, offline real, Alexa e Share | [**Baixar APK (Última Versão)**](https://github.com/neperz/copito-android/releases/latest) | [neperz/copito-android](https://github.com/neperz/copito-android) |
-| **🍎 iPhone / iOS (Nativo)** | App 100% SwiftUI com `AVAudioSession`, `MPNowPlayingInfoCenter`, offline real, AirPlay/Alexa e Share | [**Releases / IPA / Xcode**](https://github.com/neperz/copito-ios/releases/latest) | [neperz/copito-ios](https://github.com/neperz/copito-ios) |
+> 🔒 O código-fonte dos aplicativos nativos é privado; todos os instaladores oficiais (APK / IPA) são distribuídos diretamente pela aba [**Releases**](https://github.com/neperz/copito/releases/latest) deste repositório.
+
+| Plataforma | Descrição | Acesso / Download Direto |
+| :--- | :--- | :--- |
+| **🌐 Web Player (PWA)** | Roda direto no navegador (PC/Mac/Mobile), sem instalar nada | [**Abrir COPITO Web**](https://neperz.github.io/gunzito-player/) |
+| **🤖 Android (APK)** | App nativo com tela bloqueada contínua, offline real, Karaokê, Alexa e Share | [**Baixar `copito-v1.0.0.apk`**](https://github.com/neperz/copito/releases/latest/download/copito-v1.0.0.apk) |
+| **🍎 iPhone / iOS (IPA)** | App nativo SwiftUI (`AVAudioSession`, Lockscreen, offline real, AirPlay/Alexa e Share) | [**Ver Releases / TestFlight**](https://github.com/neperz/copito/releases/latest) |
 
 <p align="center"><img src="./assets/copito-divider.svg" width="100%" /></p>
 
 ## 🚀 Como Usar o COPITO
 
 1. **Escolha sua plataforma** na tabela acima (Web, Android APK ou iPhone/iOS).
+   - *No Android:* baixe o `.apk`, toque para instalar e, se o celular pedir, permita *"Instalar apps desconhecidos"*.
 2. **Desbloqueio VIP (primeiro acesso):** digite a palavra-chave **`pioneiros`** — ela fica salva no seu dispositivo e só é pedida uma vez.
 3. **Explore o catálogo completo:**
    - Abas: **🌈 Todas**, **🔥 Ativas**, **💎 Raridades** (faixas desativadas que continuam tocando), **❤️ Curtidas** e **📥 Offline**.
@@ -61,4 +64,4 @@ O **COPITO** é 100% gratuito e mantido de fã para fã. Se você curte o projet
 ## ⚖️ Aviso de Direitos (De Fã para Fã)
 
 > Todas as músicas, letras e artes pertencem exclusivamente ao **Gunzito (Murilo Gun)**.
-> O COPITO é uma obra independente feita **de fã para fã** — um conjunto de players alternativos que fazem referência direta aos áudios hospedados oficialmente no site do Gunzito. Nenhum arquivo de música é hospedado ou redistribuído nestes repositórios.
+> O COPITO é uma obra independente feita **de fã para fã** — um conjunto de players alternativos que fazem referência direta aos áudios hospedados oficialmente no site do Gunzito. Nenhum arquivo de música é hospedado ou redistribuído neste repositório.
