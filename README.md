@@ -30,7 +30,7 @@ O **COPITO** nasceu para facilitar ouvir todo o catálogo do **Gunzito** em qual
 
 1. **Escolha sua plataforma** na tabela acima (Web, Android APK ou iPhone/iOS).
    - *No Android:* baixe o `.apk`, toque para instalar e, se o celular pedir, permita *"Instalar apps desconhecidos"*.
-2. **Desbloqueio VIP (primeiro acesso):** digite a palavra-chave **`pioneiros`** — ela fica salva no seu dispositivo e só é pedida uma vez.
+2. **Desbloqueio VIP (primeiro acesso):** o app pede uma palavra-chave secreta na primeira vez — **entre em contato com os pioneiros para descobrir** 😉 *(depois de desbloqueado, fica salvo no seu dispositivo)*.
 3. **Explore o catálogo completo:**
    - Abas: **🌈 Todas**, **🔥 Ativas**, **💎 Raridades** (faixas desativadas que continuam tocando), **❤️ Curtidas** e **📥 Offline**.
    - Filtre por **estilo/ritmo** (Pop, Samba, MPB, Rock, Pagode, Forró, etc.), busque por título ou trecho da letra e ordene como preferir.
